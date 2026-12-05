@@ -176,6 +176,10 @@
 
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-543%20hrs%2023%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-133%20hrs%2044%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -217,22 +221,50 @@ Sunday                   3 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    59 mins             ███████████░░░░░░░░░░░░░░   43.98 % 
+Python                   42 mins             ████████░░░░░░░░░░░░░░░░░   31.45 % 
+Markdown                 32 mins             ██████░░░░░░░░░░░░░░░░░░░   24.31 % 
+TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Codex Vscode             46 mins             █████████░░░░░░░░░░░░░░░░   34.70 % 
+Claude Code              41 mins             ████████░░░░░░░░░░░░░░░░░   30.85 % 
+Antigravity Desktop      31 mins             ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
+VS Code                  15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+report                   44 mins             ████████░░░░░░░░░░░░░░░░░   32.79 % 
+AllocationV2             41 mins             ████████░░░░░░░░░░░░░░░░░   30.85 % 
+x20-216-167-127-87-14353 29 mins             █████░░░░░░░░░░░░░░░░░░░░   21.67 % 
+vs                       16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  2 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 hrs 3 mins (91.68%)
+
+✍️ 2,042 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 463,871 Input Tokens, 253,278 Output Tokens
+
+💵 $51.37 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 28 AI Prompts
+
+DeepSeek                 2,046 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 581 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -250,7 +282,7 @@ Jupyter Notebook         1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yzl5203/yzl5203/master/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 02:43:01 UTC
+ Last Updated on 05/12/2026 01:12:32 UTC
 <!--END_SECTION:waka-->
   
 </td></tr>
