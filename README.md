@@ -221,46 +221,48 @@ Sunday                   3 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    57 mins             ████████████████░░░░░░░░░   62.80 % 
-Python                   34 mins             █████████░░░░░░░░░░░░░░░░   37.20 % 
+Python                   1 hr 36 mins        ████████████████░░░░░░░░░   63.69 % 
+Other                    30 mins             █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+Markdown                 14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+JavaScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 🔥 Editors: 
-Codex Vscode             46 mins             █████████████░░░░░░░░░░░░   51.28 % 
-Antigravity Desktop      29 mins             ████████░░░░░░░░░░░░░░░░░   32.03 % 
-VS Code                  15 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
+Codex Vscode             1 hr 19 mins        █████████████░░░░░░░░░░░░   52.71 % 
+Antigravity Desktop      55 mins             █████████░░░░░░░░░░░░░░░░   36.58 % 
+VS Code                  16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
 
 🐱‍💻 Projects: 
-report                   44 mins             ████████████░░░░░░░░░░░░░   48.45 % 
-x20-216-167-127-87-14353 29 mins             ████████░░░░░░░░░░░░░░░░░   32.02 % 
-vs                       16 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-new-chat-5               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-new-chat                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+report                   1 hr 16 mins        █████████████░░░░░░░░░░░░   50.50 % 
+电鸿提交材料                   58 mins             ██████████░░░░░░░░░░░░░░░   38.32 % 
+vs                       16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+new-chat                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 💻 Operating System: 
-Windows                  1 hr 31 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 20 mins (87.7%)
+⏱ AI Coding Time: 2 hrs 20 mins (92.58%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 1,993 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 284,109 Input Tokens, 54,419 Output Tokens
+🔤 249,493 Input Tokens, 73,033 Output Tokens
 
-💵 $0.21 Estimated AI Cost This Week
+💵 $2.34 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 19 AI Prompts
+🧠 6 AI Sessions, 30 AI Prompts
 
+GPT                      1,993 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 75 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 62 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -278,7 +280,7 @@ Jupyter Notebook         1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yzl5203/yzl5203/master/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:48:45 UTC
+ Last Updated on 11/12/2026 09:20:31 UTC
 <!--END_SECTION:waka-->
   
 </td></tr>
