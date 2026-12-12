@@ -176,11 +176,11 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-543%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-545%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-134%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%204%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -221,47 +221,45 @@ Sunday                   3 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   1 hr 36 mins        ████████████████░░░░░░░░░   63.69 % 
-Other                    30 mins             █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-Markdown                 14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-JavaScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Python                   1 hr 5 mins         ██████████████████░░░░░░░   70.32 % 
+Markdown                 14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 19 mins        █████████████░░░░░░░░░░░░   52.71 % 
-Antigravity Desktop      55 mins             █████████░░░░░░░░░░░░░░░░   36.58 % 
-VS Code                  16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+Codex Vscode             1 hr 2 mins         █████████████████░░░░░░░░   67.28 % 
+Antigravity Desktop      29 mins             ████████░░░░░░░░░░░░░░░░░   31.51 % 
+VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 
 🐱‍💻 Projects: 
-report                   1 hr 16 mins        █████████████░░░░░░░░░░░░   50.50 % 
-电鸿提交材料                   58 mins             ██████████░░░░░░░░░░░░░░░   38.32 % 
-vs                       16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
-new-chat                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+电鸿提交材料                   58 mins             ████████████████░░░░░░░░░   62.00 % 
+report                   35 mins             ██████████░░░░░░░░░░░░░░░   38.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 33 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 20 mins (92.58%)
+⏱ AI Coding Time: 1 hr 33 mins (100.0%)
 
 ✍️ 1,993 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 249,493 Input Tokens, 73,033 Output Tokens
+🔤 129,227 Input Tokens, 68,339 Output Tokens
 
-💵 $2.34 Estimated AI Cost This Week
+💵 $2.19 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 30 AI Prompts
+🧠 4 AI Sessions, 18 AI Prompts
 
 GPT                      1,993 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 62 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 59 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -280,7 +278,7 @@ Jupyter Notebook         1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yzl5203/yzl5203/master/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:20:31 UTC
+ Last Updated on 12/12/2026 09:51:01 UTC
 <!--END_SECTION:waka-->
   
 </td></tr>
