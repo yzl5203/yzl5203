@@ -221,46 +221,36 @@ Sunday                   3 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   1 hr 5 mins         ██████████████████░░░░░░░   70.32 % 
-Markdown                 14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
-Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+Python                   3 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 2 mins         █████████████████░░░░░░░░   67.28 % 
-Antigravity Desktop      29 mins             ████████░░░░░░░░░░░░░░░░░   31.51 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+Antigravity Desktop      3 mins              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-电鸿提交材料                   58 mins             ████████████████░░░░░░░░░   62.00 % 
-report                   35 mins             ██████████░░░░░░░░░░░░░░░   38.00 % 
+report                   3 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 33 mins        █████████████████████████   100.00 % 
+Windows                  3 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 33 mins (100.0%)
+⏱ AI Coding Time: 3 mins (100.0%)
 
-✍️ 1,993 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 129,227 Input Tokens, 68,339 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $2.19 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 18 AI Prompts
-
-GPT                      1,993 lines         █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🧠 1 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 59 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 0 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -278,7 +268,7 @@ Jupyter Notebook         1 repo              ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yzl5203/yzl5203/master/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:29:46 UTC
+ Last Updated on 17/12/2026 22:22:17 UTC
 <!--END_SECTION:waka-->
   
 </td></tr>
